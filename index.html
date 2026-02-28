@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>Student Dashboard</h1>
+        <button class="dark-mode"><i class="fa-solid fa-moon"></i></button>
+      </header>
+
+      <section class="counter-section">
+        <h1>Counter</h1>
+        <div class="counter-display">0</div>
+        <div class="counter-btns">
+          <button id="decrease">-</button>
+          <button id="reset">Reset</button>
+          <button id="increase">+</button>
+        </div>
+      </section>
+
+      <section class="user-information">
+        <h2>Users</h2>
+        <button id="loadUsers" class="user-btn">Load Users</button>
+        <div id="usersWrapper" class="users-wrapper"></div>
+      </section>
+    </main>
+    <script
+      src="https://kit.fontawesome.com/1fc2025c81.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
